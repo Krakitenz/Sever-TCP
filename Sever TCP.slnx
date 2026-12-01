@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Client/Client.vcxproj" Id="32ea5316-f4d2-4c66-8ce2-044f5cb62aaf" />
+  <Project Path="Sever TCP/Sever TCP.vcxproj" Id="8e3f8223-b542-43d4-856e-67f75a5b81f0" />
+</Solution>
